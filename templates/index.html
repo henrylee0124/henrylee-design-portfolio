@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dieter Vander Velpen Architects | Luxury Portfolio</title>
+  
+  <!-- Cormorant Garamond, Inter, and JetBrains Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #171717;
+      overflow-x: hidden;
+    }
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fade-in 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- 1. NAVIGATION BAR -->
+  <header id="global-header" class="fixed top-0 left-0 w-full z-40 transition-colors duration-500 bg-transparent text-white">
+    <div class="w-full max-w-[1700px] mx-auto px-6 py-6 md:py-8 grid grid-cols-3 items-center">
+      <!-- Left: Hamburger Menu Trigger -->
+      <div class="flex items-center justify-start">
+        <button id="hamburger-btn" aria-label="Menu" class="group flex flex-col justify-center gap-[6px] p-2 hover:opacity-70 transition-opacity focus:outline-none cursor-pointer">
+          <span class="block w-6 h-[1px] bg-current transition-transform duration-300"></span>
+          <span class="block w-6 h-[1px] bg-current transition-transform duration-300"></span>
+        </button>
+      </div>
+
+      <!-- Center: Logo -->
+      <div class="flex items-center justify-center">
+        <a href="/" class="group flex flex-col items-center text-center">
+          <h1 class="text-sm md:text-xl font-serif tracking-[0.25em] md:tracking-[0.28em] font-medium leading-none uppercase transition-opacity group-hover:opacity-80 whitespace-nowrap">
+            HENRY LEE DESIGN
+          </h1>
+          <span class="text-[7px] md:text-[9px] font-mono tracking-[0.35em] md:tracking-[0.4em] uppercase mt-1.5 md:mt-2.5 opacity-90 whitespace-nowrap">
+            ARCHITECTURE & INTERIOR
+          </span>
+        </a>
+      </div>
+
+      <!-- Right: Search & Language Switch -->
+      <div class="flex items-center justify-end gap-2 md:gap-4 font-mono">
+        <!-- LANG_SWITCHER -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Hamburger Drawer Menu -->
+  <div id="hamburger-menu" class="fixed inset-y-0 left-0 w-[85%] md:w-[400px] z-[60] bg-[#FAF7F2] transform -translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col pt-24 px-10 shadow-2xl overflow-y-auto hidden-accessibility text-neutral-900 border-r border-stone-200/50">
+    <!-- Close Button Top Left -->
+    <button id="close-hamburger-btn" class="absolute top-6 left-6 md:top-8 md:left-8 p-3 hover:opacity-70 transition-opacity focus:outline-none cursor-pointer flex items-center gap-2 group" aria-label="Close menu">
+      <div class="relative w-5 h-5 group-hover:rotate-90 transition-transform duration-300">
+        <span class="absolute top-1/2 left-0 w-5 h-[1px] bg-neutral-900 transform rotate-45"></span>
+        <span class="absolute top-1/2 left-0 w-5 h-[1px] bg-neutral-900 transform -rotate-45"></span>
+      </div>
+    </button>
+    
+    <nav class="flex flex-col mt-4 mb-auto w-full">
+      <a href="/about.html" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">ABOUT</a>
+      <a href="/portfolio.html" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">PORTFOLIO</a>
+      <a href="/index.html#video-section" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">PROCESS</a>
+      <a href="/index.html#footer-section" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">CONTACT</a>
+      <button aria-label="Search architecture projects" class="menu-item search-trigger w-full text-left py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300 cursor-pointer flex items-center justify-between">
+        <span>SEARCH</span>
+        <svg class="w-4 h-4 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.637 10.637z"></path></svg>
+      </button>
+    </nav>
+
+    <div class="mt-16 pb-12">
+      <h4 class="font-serif text-base text-neutral-900 tracking-[0.1em] uppercase">HENRY LEE DESIGN</h4>
+      <p class="font-mono text-[9px] tracking-[0.3em] text-neutral-400 mt-2 uppercase">ARCHITECTURE & INTERIOR</p>
+      
+      <div class="flex items-center gap-5 mt-8">
+        <a href="https://www.instagram.com/henryleedesignltd/" target="_blank" aria-label="Instagram" class="text-neutral-500 hover:text-neutral-900 transition-colors">
+          <svg class="w-4 h-4 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/henryleedesignltd" target="_blank" aria-label="Facebook" class="text-neutral-500 hover:text-neutral-900 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="hamburger-overlay" class="fixed inset-0 z-[55] bg-[#FAF7F2]/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-500"></div>
+
+  <!-- 2. HIGH-END cinematic HERO CAROUSEL -->
+  <section id="hero-section" class="relative h-screen w-full bg-black overflow-hidden select-none">
+    
+    <!-- Hero Slider Container -->
+    <div id="hero-slider-wrapper" class="absolute inset-0 w-full h-full">
+      <!-- Injected by JS on load -->
+    </div>
+
+    <!-- Dark Shading Tint Overlay -->
+    <div class="absolute inset-x-0 bottom-0 top-0 bg-neutral-950/40 z-10"></div>
+
+    <!-- Hero Slider Title & Info Center-Bottom -->
+    <div class="absolute bottom-[18%] left-0 w-full z-20 px-6 flex flex-col items-center">
+      <div class="text-center max-w-4xl">
+        <a id="hero-project-link" href="#" class="no-underline">
+          <h2 id="hero-title" class="text-3xl md:text-6xl font-serif text-white tracking-[0.25em] hover:opacity-85 transition-all cursor-pointer font-light leading-none duration-700 uppercase">
+            <!-- Title -->
+          </h2>
+        </a>
+        <p id="hero-subtitle" class="text-[10px] md:text-[11px] font-mono text-neutral-300 tracking-[0.35em] mt-6 uppercase leading-relaxed font-light duration-700">
+          <!-- Subtitle -->
+        </p>
+      </div>
+    </div>
+
+    <!-- Premium Thin Boundary Line -->
+    <div class="absolute bottom-[13%] left-0 w-full z-20 px-6 md:px-12">
+      <div class="w-full border-t border-white/20"></div>
+    </div>
+
+    <!-- Carousel Controls (Left, Pages tracker dots, Right arrows) -->
+    <div class="absolute bottom-6 left-0 w-full z-20 px-6 md:px-12 flex justify-between items-center text-white">
+      <button id="hero-prev" class="group flex items-center gap-3 p-3 text-[10px] font-mono tracking-[0.25em] uppercase hover:opacity-75 transition-opacity focus:outline-none cursor-pointer">
+        <svg class="w-4 h-4 stroke-[1.2] transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"></path></svg>
+        <span class="hidden md:inline">PREV</span>
+      </button>
+
+      <!-- Bullet Indicators -->
+      <div id="hero-bullets" class="flex gap-4">
+        <!-- Bullets injected dynamically -->
+      </div>
+
+      <button id="hero-next" class="group flex items-center gap-3 p-3 text-[10px] font-mono tracking-[0.25em] uppercase hover:opacity-75 transition-opacity focus:outline-none cursor-pointer">
+        <span class="hidden md:inline">NEXT</span>
+        <svg class="w-4 h-4 stroke-[1.2] transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- 3. SELECTED PORTFOLIO GRID -->
+  <section id="portfolio-section" class="w-full bg-[#FAF7F2] py-24 md:py-36 px-6 md:px-12 lg:px-24 max-w-[1700px] mx-auto">
+    <div class="text-center mb-16 md:mb-24">
+      <span class="text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase">
+        SELECTED WORK
+      </span>
+      <h3 class="text-3xl md:text-4xl font-serif text-neutral-900 tracking-[0.15em] font-light uppercase mt-3">
+        THE PORTFOLIO
+      </h3>
+    </div>
+
+    <!-- 2-Column Asymmetric Masonry Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 lg:gap-32 items-start">
+      <!-- Column 1 -->
+      <div class="flex flex-col gap-16 md:gap-32">
+        <!-- PROJECTS_GRID_PLACEHOLDER_COL1 -->
+      </div>
+
+      <!-- Column 2 -->
+      <div class="flex flex-col gap-16 md:gap-32 pt-0 md:pt-24 lg:pt-36">
+        <!-- PROJECTS_GRID_PLACEHOLDER_COL2 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CALL TO ACTION BLOCK -->
+  <section id="cta-section" class="relative w-full h-[55vh] md:h-[65vh] overflow-hidden bg-[#FAF7F2]">
+    <div class="absolute inset-0 w-full h-full opacity-70">
+      <img
+        src="/image/WU1.webp"
+        alt="Minimalist luxury warm oak living room with custom cabinetry and grey furniture"
+        class="w-full h-full object-cover brightness-[0.7] md:brightness-75 scale-100 transition-transform duration-700"
+        referrerPolicy="no-referrer"
+      />
+    </div>
+    
+    <div class="absolute inset-0 z-10 flex flex-col items-center justify-center text-center px-4">
+      <span class="text-[10px] font-mono tracking-[0.35em] text-neutral-300 uppercase mb-4 md:mb-6">
+        FURTHER EXPLORATION
+      </span>
+      <h3 class="text-3xl md:text-5xl lg:text-6xl font-serif text-white tracking-[0.18em] font-light uppercase leading-tight max-w-5xl">
+        FROM VISION TO ARCHITECTURAL REALITY.
+      </h3>
+      
+      <a href="/portfolio.html" class="mt-10 px-8 py-4 bg-[#1a1a1a] text-white hover:bg-white hover:text-black transition-all duration-500 font-mono text-[11px] tracking-[0.3em] uppercase border border-[#1a1a1a] shadow-lg rounded-none">
+        DISCOVER OUR PORTFOLIO
+      </a>
+    </div>
+  </section>
+
+  <!-- 5. PROCESS SECTION -->
+  <section id="video-section" class="w-full bg-[#FAF7F2] py-24 md:py-36 px-6 md:px-12 lg:px-24 max-w-[1700px] mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-center">
+      <!-- Left text info -->
+      <div class="lg:col-span-5 flex flex-col items-start pr-0 lg:pr-8">
+        <span class="text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase mb-5">
+          OUR PROCESS
+        </span>
+        
+        <h3 class="text-3xl md:text-4xl lg:text-5xl font-serif text-neutral-900 tracking-[0.1em] font-light leading-snug uppercase mb-10">
+          Let’s create <br />
+          something <br />
+          timeless. <br />
+          Enduring, <br />
+          quiet luxury.
+        </h3>
+
+        <button id="watch-video-btn" class="px-8 py-4 bg-black text-white hover:bg-neutral-800 transition-colors duration-300 font-mono text-[11px] tracking-[0.3em] uppercase rounded-none flex items-center gap-3.5 group focus:outline-none cursor-pointer">
+          <svg class="w-4 h-4 stroke-[1.5] group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          DETAIL
+        </button>
+      </div>
+
+      <!-- Right image cover with custom overlaid typography -->
+      <div class="lg:col-span-7 flex justify-center relative">
+        <div class="relative w-full max-w-[550px] aspect-square overflow-hidden bg-neutral-200 shadow-sm group">
+          <img
+            src="/image/HK_GARDEN2.jpg"
+            alt="Architecture design process sketching and material craft"
+            class="w-full h-full object-cover brightness-90 group-hover:scale-105 transition-transform duration-1000"
+            referrerPolicy="no-referrer"
+          />
+          
+          <div class="absolute inset-0 bg-black/20 flex flex-col items-center justify-center p-6 text-center select-none pointer-events-none">
+            <div class="flex flex-col items-center gap-2">
+              <div class="text-white text-base md:text-xl font-mono tracking-[1.4em] font-light uppercase translate-x-[0.7em]">
+                HENRY
+              </div>
+              <div class="text-white text-base md:text-xl font-mono tracking-[1.4em] font-light uppercase translate-x-[0.7em] mt-3">
+                LEE
+              </div>
+              <div class="text-white text-base md:text-xl font-mono tracking-[1.4em] font-light uppercase translate-x-[0.7em] mt-3">
+                DESIGN
+              </div>
+              
+              <div class="w-[180px] md:w-[220px] h-[1px] bg-white/60 my-6"></div>
+              
+              <div class="text-white text-[9px] md:text-[11px] font-mono tracking-[0.2em] font-light uppercase">
+                ARCHITECTURE & INTERIOR
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ABOUT/STUDIO PROFILE -->
+  <section id="about-section" class="w-full bg-[#FAF7F2] max-w-[1700px] mx-auto overflow-hidden border-t border-stone-200/50">
+    <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+      <!-- Left portrait image block -->
+      <div class="lg:col-span-6 relative w-full min-h-[450px] md:min-h-[550px] lg:min-h-[700px] xl:min-h-[800px] overflow-hidden">
+        <img
+          src="/image/HK_GARDEN.jpg"
+          alt="Portrait of Architect"
+          class="absolute inset-0 w-full h-full object-cover brightness-95"
+          referrerPolicy="no-referrer"
+        />
+      </div>
+
+      <!-- Right editorial copy -->
+      <div class="lg:col-span-6 flex flex-col justify-center items-start py-20 md:py-28 lg:py-36 px-6 md:px-16 lg:px-24">
+        <span class="text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase mb-5">
+          STUDIO PROFILE
+        </span>
+        
+        <h3 class="text-3xl md:text-4xl lg:text-5xl font-serif text-neutral-900 tracking-[0.1em] font-light leading-[1.3] uppercase mb-8">
+          Henry Lee Design Ltd, <br />
+          Hong Kong based architecture <br />
+          interior office specializing <br />
+          in high end residential <br />
+          & commercial design.
+        </h3>
+
+        <p class="text-xs md:text-sm text-neutral-500 font-light tracking-[0.12em] leading-[2] uppercase max-w-lg mb-10">
+          We believe that interior design is not just about a space looks - it's about how it makes you feel.
+        </p>
+
+        <a href="/about.html" class="px-8 py-4 bg-black text-white hover:bg-neutral-800 transition-colors duration-300 font-mono text-[11px] tracking-[0.3em] uppercase rounded-none">
+          MEET THE TEAM
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. DETAILED LUXURY PROCESS OVERLAY DRAWER/PAGE -->
+  <div id="video-modal" class="fixed inset-0 z-50 bg-[#FAF7F2]/98 backdrop-blur-md hidden opacity-0 transition-opacity duration-300 overflow-y-auto">
+    <button id="close-video-btn" class="fixed top-4 right-4 md:top-6 md:right-6 text-neutral-900 bg-white/80 backdrop-blur-sm md:bg-transparent md:backdrop-blur-none px-4 py-3 md:p-3 shadow-sm md:shadow-none border border-neutral-200/50 md:border-none z-[60] hover:opacity-65 focus:outline-none cursor-pointer flex items-center gap-2 font-mono text-[10px] tracking-[0.2em]" aria-label="Close process">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+      CLOSE
+    </button>
+
+    <div class="min-h-full w-full flex items-center justify-center p-4 md:p-12 py-20 md:py-12">
+      <div class="w-full max-w-5xl bg-[#FAF7F2] p-6 md:p-16 border border-neutral-200/50 shadow-2xl relative mt-4 mb-4 md:my-auto">
+        <div class="text-center mb-16">
+        <span class="text-[10px] font-mono tracking-[0.35em] text-neutral-400 uppercase block mb-3">
+          METHODOLOGY
+        </span>
+        <h2 class="text-3xl md:text-5xl font-serif text-neutral-900 tracking-[0.08em] font-light uppercase">
+          OUR DESIGN PROCESS
+        </h2>
+        <div class="w-16 h-[1px] bg-[#B59F7E] mx-auto mt-6"></div>
+      </div>
+
+      <!-- Steps grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16">
+        <!-- Step 1 -->
+        <div class="flex gap-6 items-start border-t border-stone-200/60 pt-8 group">
+          <span class="font-serif text-2xl text-neutral-400 tracking-widest leading-none font-light">01</span>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h4 class="font-serif text-xs md:text-[14px] text-neutral-900 tracking-[0.12em] uppercase font-light leading-snug group-hover:text-[#B59F7E] transition-colors duration-300">
+                STRATEGIC LAYOUT & CONCEPT
+              </h4>
+              <p class="text-[10px] font-mono tracking-widest text-[#B59F7E] uppercase mt-1">
+                Timeline: 2 – 3 Weeks
+              </p>
+            </div>
+            
+            <div class="flex flex-col gap-2">
+              <span class="text-[9px] font-mono tracking-[0.2em] text-neutral-400 uppercase">Scope & Delivery:</span>
+              <ul class="flex flex-col gap-3 text-[11px] md:text-xs text-neutral-500 font-light tracking-wide leading-relaxed uppercase">
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Rapid Diagnostic:</strong> Immediate on-site survey, spatial diagnosis, and fast-track alignment on budget and hard move-in deadlines.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Layout Optimization:</strong> Draft high-efficiency space-planning options within days to maximize usable floor area and volumetric efficiency.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Visual Direction:</strong> High-fidelity 3D renderings and immediate physical moodboard presentation for quick aesthetic sign-off.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Management Submission:</strong> Immediate preparation and submission of architectural layouts to property management or landlord teams for rapid vetting.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="flex gap-6 items-start border-t border-stone-200/60 pt-8 group">
+          <span class="font-serif text-2xl text-neutral-400 tracking-widest leading-none font-light">02</span>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h4 class="font-serif text-xs md:text-[14px] text-neutral-900 tracking-[0.12em] uppercase font-light leading-snug group-hover:text-[#B59F7E] transition-colors duration-300">
+                DETAIL DESIGN & TECHNICAL INTEGRATION
+              </h4>
+              <p class="text-[10px] font-mono tracking-widest text-[#B59F7E] uppercase mt-1">
+                Timeline: 3 – 4 Weeks
+              </p>
+            </div>
+            
+            <div class="flex flex-col gap-2">
+              <span class="text-[9px] font-mono tracking-[0.2em] text-neutral-400 uppercase">Scope & Delivery:</span>
+              <ul class="flex flex-col gap-3 text-[11px] md:text-xs text-neutral-500 font-light tracking-wide leading-relaxed uppercase">
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Fast-Track Sourcing:</strong> Express selection of premium finishes, stones, lighting fixtures, and sanitary ware with optimized lead times to avoid supply chain delays.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">MEP Coordination:</strong> Simultaneous integration of complex HVAC, smart home automation, and electrical layouts into clean architectural planes.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Construction Drawings:</strong> Rapid production of a comprehensive drawing package—including reflected ceiling plans, power layouts, and detailed millwork sections—for immediate contractor bidding.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="flex gap-6 items-start border-t border-stone-200/60 pt-8 group">
+          <span class="font-serif text-2xl text-neutral-400 tracking-widest leading-none font-light">03</span>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h4 class="font-serif text-xs md:text-[14px] text-neutral-900 tracking-[0.12em] uppercase font-light leading-snug group-hover:text-[#B59F7E] transition-colors duration-300">
+                SITE MANAGEMENT & CONSTRUCT
+              </h4>
+              <p class="text-[10px] font-mono tracking-widest text-[#B59F7E] uppercase mt-1">
+                Timeline: 2 – 5 Months (Depending on project scale and structural complexity)
+              </p>
+            </div>
+            
+            <div class="flex flex-col gap-2">
+              <span class="text-[9px] font-mono tracking-[0.2em] text-neutral-400 uppercase">Scope & Delivery:</span>
+              <ul class="flex flex-col gap-3 text-[11px] md:text-xs text-neutral-500 font-light tracking-wide leading-relaxed uppercase">
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Overlapping Schedules:</strong> Overlapping demolition, MEP first-fix, and off-site millwork fabrication to compress the critical path.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Trade Synchronization:</strong> Hyper-coordinated management of specialized subcontractors (master joiners, masons, electricians) to optimize daily site efficiency and restricted working hours.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Micro-Supervision:</strong> Daily site coordination and weekly milestone tracking to prevent variation orders, ensure rigorous quality standards, and guarantee on-time delivery.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="flex gap-6 items-start border-t border-stone-200/60 pt-8 group">
+          <span class="font-serif text-2xl text-neutral-400 tracking-widest leading-none font-light">04</span>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h4 class="font-serif text-xs md:text-[14px] text-neutral-900 tracking-[0.12em] uppercase font-light leading-snug group-hover:text-[#B59F7E] transition-colors duration-300">
+                FF&E CURATION & SITE HANDOVER
+              </h4>
+              <p class="text-[10px] font-mono tracking-widest text-[#B59F7E] uppercase mt-1">
+                Timeline: Executed in tandem with Part 03 (Final On-Site Styling: 3 – 5 Days)
+              </p>
+            </div>
+            
+            <div class="flex flex-col gap-2">
+              <span class="text-[9px] font-mono tracking-[0.2em] text-neutral-400 uppercase">Scope & Delivery:</span>
+              <ul class="flex flex-col gap-3 text-[11px] md:text-xs text-neutral-500 font-light tracking-wide leading-relaxed uppercase">
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Parallel Procurement:</strong> Furniture, custom rugs, fabrics, and decorative art are ordered during Part 02 and tracked continuously alongside site progress.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Express Installation:</strong> White-glove logistical staging, loose furniture assembly, art hanging, and lighting fine-tuning completed within days.
+                </li>
+                <li class="list-none">
+                  <strong class="font-medium text-neutral-800">Snagging & Handover:</strong> Fast-track defect listing and immediate rectification for a pristine, turn-key handover, ensuring a seamless move-in experience.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer credit -->
+      <div class="w-full text-center mt-16 border-t border-stone-200/40 pt-8">
+        <p class="text-[8.5px] font-mono tracking-[0.4em] text-neutral-400 uppercase">
+          WE DESIGN WHAT YOU DESERVE
+        </p>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- 8. MINIMALIST LUXURY SEARCH OVERLAY -->
+  <div id="search-overlay" class="fixed inset-0 z-50 bg-[#FAF7F2]/98 backdrop-blur-md flex flex-col pt-32 px-6 hidden opacity-0 transition-opacity duration-300">
+    <button id="close-search-btn" class="absolute top-8 right-6 md:right-12 lg:right-24 text-[10px] font-mono tracking-[0.2em] text-neutral-400 hover:text-black uppercase focus:outline-none cursor-pointer flex items-center gap-2">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+      CLOSE PANEL
+    </button>
+
+    <div id="search-container" class="w-full max-w-3xl mx-auto flex flex-col gap-8">
+      <div class="flex flex-col gap-3">
+        <span class="text-[9.5px] font-mono tracking-[0.35em] text-[#B59F7E] uppercase">
+          DESIGN REGISTRY SEARCH ENGINE
+        </span>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="ENTER LOCATION, MATERIAL, OR SCALE (E.G. WALNUT, ANTWERP, MEDIUM)..."
+          class="w-full bg-transparent border-b border-stone-300 text-neutral-950 font-serif text-2xl md:text-3xl focus:outline-none pb-4 tracking-[0.08em] placeholder:text-stone-300 placeholder:italic uppercase"
+        />
+      </div>
+
+      <!-- Quick Category Hints -->
+      <div class="flex flex-wrap gap-4 text-[10px] font-mono tracking-widest text-neutral-400 uppercase mt-2">
+        <span>SUGGESTED FILTERS:</span>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">ANTWERP</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">WALNUT</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">MARBLE</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">MEDIUM</button>
+      </div>
+
+      <!-- Live Search Results Grid -->
+      <div id="search-results" class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8 max-h-[50vh] overflow-y-auto pt-6 border-t border-stone-200/55 scrollbar-thin">
+        <!-- Results injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. FOOTER -->
+  <footer id="footer-section" class="w-full bg-[#E5DCD0] text-neutral-900 border-t border-stone-300 py-16 px-6 md:px-12 lg:px-20 transition-colors duration-300">
+    <div class="max-w-[1700px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-start">
+      
+      <!-- LEFT: Brand Logo & Socials -->
+      <div class="lg:col-span-4 flex flex-col items-start">
+        <h3 class="font-serif text-3xl md:text-4xl tracking-[0.05em] text-neutral-900 uppercase font-light leading-none mb-6">
+          HENRY LEE DESIGN
+        </h3>
+        <div class="flex items-center gap-4">
+          <!-- Instagram SVG -->
+          <a href="https://www.instagram.com/henryleedesignltd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-neutral-800 hover:text-neutral-500 transition-colors duration-200">
+            <svg class="w-5 h-5 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- Facebook SVG -->
+          <a href="https://www.facebook.com/henryleedesignltd" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-neutral-800 hover:text-neutral-500 transition-colors duration-200">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- CENTER: Rich Contact Details -->
+      <div class="lg:col-span-5 flex flex-col gap-4 text-xs md:text-[13px] font-sans text-neutral-700/90 tracking-wide font-light leading-relaxed">
+        <div>
+          Email: <a href="mailto:info@henrylee.com.hk" class="hover:underline text-neutral-800">info@henrylee.com.hk</a>
+        </div>
+        <div>
+          Tel: <a href="https://wa.me/85293293433" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2 decoration-neutral-400 text-neutral-800">+852 9329 3433</a> / <a href="tel:+12367006339" class="hover:underline underline-offset-2 decoration-neutral-400 text-neutral-800">+1 236 700 6339</a>
+        </div>
+        <div>
+          Address: <span class="text-neutral-800">G/F, 181 Tai Nam Street, Sham Shui Po, Hong Kong</span> <span class="text-neutral-500 italic">(Appointment Only)</span>
+        </div>
+        <div>
+          HQ: <span class="text-neutral-800">1500 - 6081 No3. Road, Richmond, BC V6Y 2B2</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: Copyright details -->
+      <div class="lg:col-span-3 flex flex-col lg:items-end gap-1.5 text-xs md:text-[13px] font-sans text-neutral-600 tracking-wide font-light lg:text-right">
+        <div class="text-neutral-800">
+          2026 HENRY LEE DESIGN
+        </div>
+        <div class="text-neutral-500">
+          All Rights Reserved.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 10. JAVASCRIPT - DYNAMIC SLIDER, HEADER SCROLL SYSTEM, VIDEO AND LIVE SEARCH -->
+  <script>
+    // Embedded projects JSON generated at build-time for interactivity
+    const PROJECT_DATA = <!-- PROJECTS_JSON_PLACEHOLDER -->;
+
+    // Header Color Changing Logic (Solid Translucent Background on Leave / Scroll)
+    const header = document.getElementById("global-header");
+    function adjustHeader() {
+      if (window.scrollY > 80) {
+        header.classList.remove("bg-transparent", "text-white");
+        header.classList.add("bg-[#FAF7F2]/95", "backdrop-blur-md", "text-neutral-900", "border-b", "border-stone-200/40", "shadow-sm");
+      } else {
+        header.classList.add("bg-transparent", "text-white");
+        header.classList.remove("bg-[#FAF7F2]/95", "backdrop-blur-md", "text-neutral-900", "border-b", "border-stone-200/40", "shadow-sm");
+      }
+    }
+    window.addEventListener("scroll", adjustHeader);
+
+    // Initial cinematic slider setup representing actual portfolio
+    let currentSlide = 0;
+    const sliderWrapper = document.getElementById("hero-slider-wrapper");
+    const heroTitle = document.getElementById("hero-title");
+    const heroSubtitle = document.getElementById("hero-subtitle");
+    const heroLink = document.getElementById("hero-project-link");
+    const heroBullets = document.getElementById("hero-bullets");
+
+    function renderSlider() {
+      // Create background slide elements
+      sliderWrapper.innerHTML = '';
+      PROJECT_DATA.forEach((proj, idx) => {
+        const slide = document.createElement("div");
+        slide.className = `absolute inset-0 w-full h-full transition-all duration-1000 ease-in-out transform ${idx === currentSlide ? 'opacity-100 scale-100' : 'opacity-0 scale-[1.04] pointer-events-none'}`;
+        slide.innerHTML = `<img src="${proj.heroImage}" alt="${proj.title}" class="w-full h-full object-cover brightness-[0.88] referrerPolicy="no-referrer" />`;
+        sliderWrapper.appendChild(slide);
+      });
+
+      // Update text with soft animations
+      heroTitle.blur();
+      heroTitle.textContent = PROJECT_DATA[currentSlide].title;
+      heroSubtitle.textContent = PROJECT_DATA[currentSlide].subtitle;
+      heroLink.href = `/portfolio/${PROJECT_DATA[currentSlide].id}.html`;
+
+      // Render dots
+      heroBullets.innerHTML = '';
+      PROJECT_DATA.forEach((_, idx) => {
+        const dot = document.createElement("button");
+        dot.className = `h-1 transition-all duration-500 focus:outline-none cursor-pointer ${idx === currentSlide ? 'w-8 bg-white' : 'w-2 bg-white/40 hover:bg-white/75'}`;
+        dot.addEventListener("click", () => {
+          currentSlide = idx;
+          renderSlider();
+        });
+        heroBullets.appendChild(dot);
+      });
+    }
+
+    // Auto Rotation for core Carousel
+    let rotationInterval = setInterval(nextSlide, 8000);
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % PROJECT_DATA.length;
+      renderSlider();
+    }
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + PROJECT_DATA.length) % PROJECT_DATA.length;
+      renderSlider();
+    }
+
+    document.getElementById("hero-prev").addEventListener("click", () => {
+      clearInterval(rotationInterval);
+      prevSlide();
+      rotationInterval = setInterval(nextSlide, 8000);
+    });
+    document.getElementById("hero-next").addEventListener("click", () => {
+      clearInterval(rotationInterval);
+      nextSlide();
+      rotationInterval = setInterval(nextSlide, 8000);
+    });
+
+    // Run slider on boot
+    renderSlider();
+
+    // VIDEO MODAL HANDLERS
+    const watchVideoBtn = document.getElementById("watch-video-btn");
+    const videoModal = document.getElementById("video-modal");
+    const closeVideoBtn = document.getElementById("close-video-btn");
+
+    watchVideoBtn.addEventListener("click", () => {
+      videoModal.classList.remove("hidden");
+      setTimeout(() => videoModal.classList.add("opacity-100"), 10);
+    });
+
+    closeVideoBtn.addEventListener("click", () => {
+      videoModal.classList.remove("opacity-100");
+      setTimeout(() => {
+        videoModal.classList.add("hidden");
+      }, 300);
+    });
+
+    // SEARCH DRAWER ENGINE HANDLERS
+    const searchOverlay = document.getElementById("search-overlay");
+    const closeSearchBtn = document.getElementById("close-search-btn");
+    const searchInput = document.getElementById("search-input");
+    const searchResults = document.getElementById("search-results");
+
+    document.querySelectorAll(".search-trigger").forEach(btn => {
+      btn.addEventListener("click", () => {
+        searchOverlay.classList.remove("hidden");
+        setTimeout(() => searchOverlay.classList.add("opacity-100"), 10);
+        searchInput.focus();
+      });
+    });
+
+    closeSearchBtn.addEventListener("click", () => {
+      searchOverlay.classList.remove("opacity-100");
+      setTimeout(() => searchOverlay.classList.add("hidden"), 300);
+    });
+
+    // Dynamic Live Searching Logic
+    function performSearch(query) {
+      searchResults.innerHTML = "";
+      const normalized = query.toLowerCase().trim();
+      if (!normalized) {
+        searchResults.innerHTML = '<span class="text-neutral-400 text-xs font-mono tracking-widest col-span-2 py-4">ENTER MATTERS IN THE INPUT LINE TO RETRIEVE SPECIMENS...</span>';
+        return;
+      }
+
+      const matched = PROJECT_DATA.filter(proj => {
+        const titleMatch = proj.title.toLowerCase().includes(normalized);
+        const subMatch = proj.subtitle.toLowerCase().includes(normalized);
+        const sizeMatch = proj.sizeCategory.toLowerCase().includes(normalized);
+        const specMatch = proj.specs.some(s => s.value.toLowerCase().includes(normalized));
+        return titleMatch || subMatch || sizeMatch || specMatch;
+      });
+
+      if (matched.length === 0) {
+        searchResults.innerHTML = '<span class="text-neutral-400 text-xs font-mono tracking-widest col-span-2 py-4">NO COMPATIBLE ARCHITECTURAL CONSTRUCTS FOUND FOR THIS CRITERION.</span>';
+        return;
+      }
+
+      matched.forEach(proj => {
+        const item = document.createElement("a");
+        item.href = `/portfolio/${proj.id}.html`;
+        item.className = "group flex items-center gap-4 p-2.5 border-b border-stone-200/50 hover:bg-stone-100/40 transition-colors";
+        item.innerHTML = `
+          <div class="w-16 h-12 bg-stone-200 overflow-hidden shrink-0">
+            <img src="${proj.heroImage}" alt="${proj.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div>
+            <h4 class="font-serif text-sm tracking-[0.08em] text-neutral-900 group-hover:text-[#B59F7E] transition-colors font-medium uppercase">${proj.title}</h4>
+            <p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mt-0.5">${proj.sizeCategory} PANEL / ${proj.specs[0].value}</p>
+          </div>
+        `;
+        searchResults.appendChild(item);
+      });
+    }
+
+    searchInput.addEventListener("input", (e) => performSearch(e.target.value));
+
+    // Suggestions hints
+    document.querySelectorAll(".search-hint").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const query = btn.textContent;
+        searchInput.value = query;
+        performSearch(query);
+      });
+    });
+
+    // Hamburger Menu Logic
+    const hamBtn = document.getElementById("hamburger-btn");
+    const closeHamBtn = document.getElementById("close-hamburger-btn");
+    const hamMenu = document.getElementById("hamburger-menu");
+    const hamOverlay = document.getElementById("hamburger-overlay");
+
+    function openHamburgerMenu() {
+      if(!hamMenu) return;
+      hamMenu.classList.remove("-translate-x-full");
+      hamOverlay.classList.remove("opacity-0", "pointer-events-none");
+      hamOverlay.classList.add("opacity-100", "pointer-events-auto");
+    }
+
+    function closeHamburgerMenu() {
+      if(!hamMenu) return;
+      hamMenu.classList.add("-translate-x-full");
+      hamOverlay.classList.remove("opacity-100", "pointer-events-auto");
+      hamOverlay.classList.add("opacity-0", "pointer-events-none");
+    }
+
+    if(hamBtn) hamBtn.addEventListener("click", openHamburgerMenu);
+    if(closeHamBtn) closeHamBtn.addEventListener("click", closeHamburgerMenu);
+    if(hamOverlay) hamOverlay.addEventListener("click", closeHamburgerMenu);
+
+    document.querySelectorAll('.menu-item').forEach(link => {
+      link.addEventListener("click", () => {
+        setTimeout(closeHamburgerMenu, 300);
+      });
+    });
+
+    // Default output
+    performSearch("");
+  </script>
+</body>
+</html>

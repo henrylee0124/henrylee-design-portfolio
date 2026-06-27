@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "9796552aa09da1f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b84dc68fc2cadea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0473580c36b2367a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "obsidian-vault/projects/en/BelvedereGarden.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BelvedereGarden"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "02c963df1a71298f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3f9b98846f66510",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45e175f43836c2a2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "df1c31286bb93990",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "94cce302c77a2494",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 369.5
+  },
+  "right": {
+    "id": "25d5d14738fdce2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac721214a9605c51",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a05aa041cdca9b41",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for gemini-code-1782159818695"
+            }
+          },
+          {
+            "id": "60b29a955c5a9e7f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from gemini-code-1782159818695"
+            }
+          },
+          {
+            "id": "f7af1cf8c8539ec1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "87110bf7cc66dd17",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "025a8c656ab96779",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of gemini-code-1782159818695"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0473580c36b2367a",
+  "lastOpenFiles": [
+    "obsidian-vault/projects/en/FortuneGarden.md",
+    "obsidian-vault/projects/en/grandcentral.md",
+    "obsidian-vault/projects/en/HONGKONGGARDEN.md",
+    "obsidian-vault/projects/en/MiamiMansion.md",
+    "obsidian-vault/projects/en/SHATINLODGEAPARTMENT.md",
+    "obsidian-vault/projects/en/TaiTamRoad.md",
+    "obsidian-vault/projects/zh/TaiTamRoad.md",
+    "obsidian-vault/projects/en/thedynasty.md",
+    "obsidian-vault/projects/en/THEHUDSON.md",
+    "obsidian-vault/projects/en/THELEGACY.md",
+    "obsidian-vault/projects/en/Themorgan.md",
+    "obsidian-vault/projects/zh/Themorgan.md",
+    "obsidian-vault/projects/en/villamonterosa.md",
+    "obsidian-vault/projects/zh/BelvedereGarden.md",
+    "obsidian-vault/projects/zh/FortuneGarden.md",
+    "obsidian-vault/projects/zh/grandcentral.md",
+    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
+    "obsidian-vault/projects/zh/MiamiMansion.md",
+    "obsidian-vault/projects/zh/SHATINLODGEAPARTMENT_ZH.md",
+    "obsidian-vault/projects/zh/THEDYNASTY.md",
+    "obsidian-vault/projects/zh/THEHUDSON.md",
+    "obsidian-vault/projects/zh/THELEGACY.md",
+    "obsidian-vault/projects/zh/villamonterosa.md",
+    "dist/image/VillaMonteRosa/01_diningroom.webp",
+    "dist/image/VillaMonteRosa/06_bedroom2.webp",
+    "dist/image/VillaMonteRosa/09_bedroom2.webp",
+    "dist/image/VillaMonteRosa/07_masterbedroom.webp",
+    "dist/image/VillaMonteRosa/08_bedroom2.webp",
+    "dist/image/VillaMonteRosa/05_bedroom1.webp",
+    "dist/image/VillaMonteRosa/05_bathroom1.webp",
+    "dist/image/VillaMonteRosa/04_studyroom.webp",
+    "dist/image/VillaMonteRosa/03_kitchen.webp",
+    "dist/image/VillaMonteRosa/02_diningroom.webp",
+    "dist/image/VillaMonteRosa",
+    "dist/image/villamonterosa",
+    "dist/image/New folder",
+    "dist/en/projects/THEDYNASTY.html",
+    "dist/zh/projects/THEDYNASTY.html",
+    "dist/zh/projects/tw-dynasty.html",
+    "dist/en/projects/tw-dynasty.html",
+    "dist/image/Dynesty",
+    "dist/zh/projects/conduit-duplex.html",
+    "dist/zh/projects/BelvedereGarden.html",
+    "obsidian-vault/projects/zh/themorgan.md",
+    "obsidian-vault/projects/en/BelvedereGarden.md",
+    "obsidian-vault/projects/en/360-west.md"
+  ]
+}

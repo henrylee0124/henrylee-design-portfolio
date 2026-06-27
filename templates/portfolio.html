@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Dieter Vander Velpen Architects</title>
+  
+  <!-- Cormorant Garamond, Inter, and JetBrains Mono Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #171717;
+      overflow-x: hidden;
+    }
+    .portfolio-card {
+      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .portfolio-card.hidden-scale {
+      opacity: 0;
+      transform: scale(0.96) translateY(5px);
+      position: absolute;
+      pointer-events: none;
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body class="font-sans">
+
+  <!-- 1. HEADER -->
+  <header id="global-header" class="fixed top-0 left-0 w-full z-40 transition-colors duration-500 bg-[#FAF7F2]/95 backdrop-blur-md text-neutral-900 border-b border-stone-200/40 shadow-sm">
+    <div class="w-full max-w-[1700px] mx-auto px-6 py-6 md:py-8 grid grid-cols-3 items-center">
+      <!-- Left: Hamburger Menu Trigger -->
+      <div class="flex items-center justify-start">
+        <button id="hamburger-btn" aria-label="Menu" class="group flex flex-col justify-center gap-[6px] p-2 hover:opacity-70 transition-opacity focus:outline-none cursor-pointer">
+          <span class="block w-6 h-[1px] bg-current transition-transform duration-300"></span>
+          <span class="block w-6 h-[1px] bg-current transition-transform duration-300"></span>
+        </button>
+      </div>
+
+      <!-- Center: Logo -->
+      <div class="flex items-center justify-center">
+        <a href="/" class="group flex flex-col items-center text-center">
+          <h1 class="text-sm md:text-xl font-serif tracking-[0.25em] md:tracking-[0.28em] font-medium leading-none uppercase transition-opacity group-hover:opacity-80 whitespace-nowrap">
+            HENRY LEE DESIGN
+          </h1>
+          <span class="text-[7px] md:text-[9px] font-mono tracking-[0.35em] md:tracking-[0.4em] uppercase mt-1.5 md:mt-2.5 opacity-90 text-[#B59F7E] whitespace-nowrap">
+            ARCHITECTURE & INTERIOR
+          </span>
+        </a>
+      </div>
+
+      <!-- Right: Search & Language Switch -->
+      <div class="flex items-center justify-end gap-2 md:gap-4 font-mono">
+        <!-- LANG_SWITCHER -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Hamburger Drawer Menu -->
+  <div id="hamburger-menu" class="fixed inset-y-0 left-0 w-[85%] md:w-[400px] z-[60] bg-[#FAF7F2] transform -translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col pt-24 px-10 shadow-2xl overflow-y-auto hidden-accessibility text-neutral-900 border-r border-stone-200/50">
+    <button id="close-hamburger-btn" class="absolute top-6 left-6 md:top-8 md:left-8 p-3 hover:opacity-70 transition-opacity focus:outline-none cursor-pointer flex items-center gap-2 group" aria-label="Close menu">
+      <div class="relative w-5 h-5 group-hover:rotate-90 transition-transform duration-300">
+        <span class="absolute top-1/2 left-0 w-5 h-[1px] bg-neutral-900 transform rotate-45"></span>
+        <span class="absolute top-1/2 left-0 w-5 h-[1px] bg-neutral-900 transform -rotate-45"></span>
+      </div>
+    </button>
+    
+    <nav class="flex flex-col mt-4 mb-auto w-full">
+      <a href="/about.html" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">ABOUT</a>
+      <a href="/portfolio.html" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">PORTFOLIO</a>
+      <a href="/index.html#video-section" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">PROCESS</a>
+      <a href="/index.html#footer-section" class="menu-item block py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300">CONTACT</a>
+      <button aria-label="Search architecture projects" class="menu-item search-trigger w-full text-left py-5 border-b border-neutral-200/60 font-mono text-[11px] tracking-[0.25em] uppercase hover:text-[#B59F7E] hover:pl-2 transition-all duration-300 cursor-pointer flex items-center justify-between">
+        <span>SEARCH</span>
+        <svg class="w-4 h-4 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.637 10.637z"></path></svg>
+      </button>
+    </nav>
+
+    <div class="mt-16 pb-12">
+      <h4 class="font-serif text-base text-neutral-900 tracking-[0.1em] uppercase">HENRY LEE DESIGN</h4>
+      <p class="font-mono text-[9px] tracking-[0.3em] text-neutral-400 mt-2 uppercase">ARCHITECTURE & INTERIOR</p>
+      
+      <div class="flex items-center gap-5 mt-8">
+        <a href="https://www.instagram.com/henryleedesignltd/" target="_blank" aria-label="Instagram" class="text-neutral-500 hover:text-neutral-900 transition-colors">
+          <svg class="w-4 h-4 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://www.facebook.com/henryleedesignltd" target="_blank" aria-label="Facebook" class="text-neutral-500 hover:text-neutral-900 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="hamburger-overlay" class="fixed inset-0 z-[55] bg-[#FAF7F2]/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-500"></div>
+
+  <!-- 2. ARCHIVE HEADER & INTERACTIVE TABS -->
+  <div class="w-full bg-[#FAF7F2] text-neutral-900 pt-32 pb-24 md:pb-36 px-6 md:px-12 lg:px-24 max-w-[1700px] mx-auto">
+    
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16 pb-12 border-b border-stone-200/40">
+      <div>
+        <!-- Back to Home Link -->
+        <a href="/" class="group inline-flex items-center gap-2 text-[10px] font-mono tracking-[0.25em] text-neutral-400 hover:text-neutral-900 uppercase transition-colors mb-6">
+          <svg class="w-3.5 h-3.5 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"></path></svg>
+          HOME
+        </a>
+        
+        <h1 class="font-serif text-4xl md:text-5xl font-light tracking-[0.05em] uppercase text-neutral-950">
+          Portfolio
+        </h1>
+        <p class="text-[11px] text-neutral-400 font-light tracking-[0.25em] uppercase mt-5 leading-relaxed max-w-xl">
+          Our everyday work is presented here, we do what we love, <br/>
+          We design what you deserve
+        </p>
+      </div>
+
+      <!-- Size Category Sorting Tabs (Extra Large, Large, Medium, Small) -->
+      <div class="flex flex-wrap gap-x-6 gap-y-3 pt-6 md:pt-0">
+        <button data-cat="All" class="cat-tab relative py-2 text-[10px] md:text-xs font-mono tracking-[0.22em] text-neutral-950 font-medium uppercase cursor-pointer focus:outline-none">
+          <span>ALL</span>
+          <div class="cat-underline absolute bottom-0 left-0 right-0 h-[2.5px] bg-[#B59F7E]"></div>
+        </button>
+        <button data-cat="Extra Large" class="cat-tab relative py-2 text-[10px] md:text-xs font-mono tracking-[0.22em] text-neutral-400 hover:text-neutral-950 uppercase cursor-pointer focus:outline-none">
+          <span>EXTRA LARGE</span>
+          <div class="cat-underline absolute bottom-0 left-0 right-0 h-[2.5px] bg-[#B59F7E] hidden"></div>
+        </button>
+        <button data-cat="Large" class="cat-tab relative py-2 text-[10px] md:text-xs font-mono tracking-[0.22em] text-neutral-400 hover:text-neutral-950 uppercase cursor-pointer focus:outline-none">
+          <span>LARGE</span>
+          <div class="cat-underline absolute bottom-0 left-0 right-0 h-[2.5px] bg-[#B59F7E] hidden"></div>
+        </button>
+        <button data-cat="Medium" class="cat-tab relative py-2 text-[10px] md:text-xs font-mono tracking-[0.22em] text-neutral-400 hover:text-neutral-950 uppercase cursor-pointer focus:outline-none">
+          <span>MEDIUM</span>
+          <div class="cat-underline absolute bottom-0 left-0 right-0 h-[2.5px] bg-[#B59F7E] hidden"></div>
+        </button>
+        <button data-cat="Small" class="cat-tab relative py-2 text-[10px] md:text-xs font-mono tracking-[0.22em] text-neutral-400 hover:text-neutral-950 uppercase cursor-pointer focus:outline-none">
+          <span>SMALL</span>
+          <div class="cat-underline absolute bottom-0 left-0 right-0 h-[2.5px] bg-[#B59F7E] hidden"></div>
+        </button>
+      </div>
+    </div>
+
+    <!-- 3. INTERLOCKING GRID PORTFOLIO LISTING -->
+    <div id="no-projects-label" class="w-full text-center py-24 border border-dashed border-stone-200 rounded-none bg-stone-50/20 hidden">
+      <span class="text-[10px] font-mono tracking-widest text-neutral-400 uppercase">
+        No architectural models found in this scale
+      </span>
+    </div>
+
+    <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 items-stretch min-h-[40vh]">
+      <!-- PROJECTS_GRID_PLACEHOLDER_PORTFOLIO -->
+    </div>
+  </div>
+
+  <!-- 4. SEARCH DRAWER OVERLAY -->
+  <div id="search-overlay" class="fixed inset-0 z-50 bg-[#FAF7F2]/98 backdrop-blur-md flex flex-col pt-32 px-6 hidden opacity-0 transition-opacity duration-300">
+    <button id="close-search-btn" class="absolute top-8 right-6 md:right-12 lg:right-24 text-[10px] font-mono tracking-[0.2em] text-neutral-400 hover:text-black uppercase focus:outline-none cursor-pointer flex items-center gap-2">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+      CLOSE PANEL
+    </button>
+
+    <div id="search-container" class="w-full max-w-3xl mx-auto flex flex-col gap-8">
+      <div class="flex flex-col gap-3">
+        <span class="text-[9.5px] font-mono tracking-[0.35em] text-[#B59F7E] uppercase">
+          DESIGN REGISTRY SEARCH ENGINE
+        </span>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="ENTER LOCATION, MATERIAL, OR SCALE (E.G. WALNUT, ANTWERP, MEDIUM)..."
+          class="w-full bg-transparent border-b border-stone-300 text-neutral-950 font-serif text-2xl md:text-3xl focus:outline-none pb-4 tracking-[0.08em] placeholder:text-stone-300 placeholder:italic uppercase"
+        />
+      </div>
+
+      <div class="flex flex-wrap gap-4 text-[10px] font-mono tracking-widest text-neutral-400 uppercase mt-2">
+        <span>SUGGESTED FILTERS:</span>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">ANTWERP</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">WALNUT</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">MARBLE</button>
+        <button class="search-hint text-[#B59F7E] hover:text-neutral-900 cursor-pointer">MEDIUM</button>
+      </div>
+
+      <div id="search-results" class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8 max-h-[50vh] overflow-y-auto pt-6 border-t border-stone-200/55 scrollbar-thin"></div>
+    </div>
+  </div>
+
+  <!-- 5. FOOTER -->
+  <footer id="footer-section" class="w-full bg-[#E5DCD0] text-neutral-900 border-t border-stone-300 py-16 px-6 md:px-12 lg:px-20 transition-colors duration-300">
+    <div class="max-w-[1700px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-start">
+      
+      <!-- LEFT: Brand Logo & Socials -->
+      <div class="lg:col-span-4 flex flex-col items-start">
+        <h3 class="font-serif text-3xl md:text-4xl tracking-[0.05em] text-neutral-900 uppercase font-light leading-none mb-6">
+          HENRY LEE DESIGN
+        </h3>
+        <div class="flex items-center gap-4">
+          <!-- Instagram SVG -->
+          <a href="https://www.instagram.com/henryleedesignltd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-neutral-800 hover:text-neutral-500 transition-colors duration-200">
+            <svg class="w-5 h-5 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- Facebook SVG -->
+          <a href="https://www.facebook.com/henryleedesignltd" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-neutral-800 hover:text-neutral-500 transition-colors duration-200">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- CENTER: Rich Contact Details -->
+      <div class="lg:col-span-5 flex flex-col gap-4 text-xs md:text-[13px] font-sans text-neutral-700/90 tracking-wide font-light leading-relaxed">
+        <div>
+          Email: <a href="mailto:info@henrylee.com.hk" class="hover:underline text-neutral-800">info@henrylee.com.hk</a>
+        </div>
+        <div>
+          Tel: <a href="https://wa.me/85293293433" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2 decoration-neutral-400 text-neutral-800">+852 9329 3433</a> / <a href="tel:+12367006339" class="hover:underline underline-offset-2 decoration-neutral-400 text-neutral-800">+1 236 700 6339</a>
+        </div>
+        <div>
+          Address: <span class="text-neutral-800">G/F, 181 Tai Nam Street, Sham Shui Po, Hong Kong</span> <span class="text-neutral-500 italic">(Appointment Only)</span>
+        </div>
+        <div>
+          HQ: <span class="text-neutral-800">1500 - 6081 No3. Road, Richmond, BC V6Y 2B2</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: Copyright details -->
+      <div class="lg:col-span-3 flex flex-col lg:items-end gap-1.5 text-xs md:text-[13px] font-sans text-neutral-600 tracking-wide font-light lg:text-right">
+        <div class="text-neutral-800">
+          2026 HENRY LEE DESIGN
+        </div>
+        <div class="text-neutral-500">
+          All Rights Reserved.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const PROJECT_DATA = <!-- PROJECTS_JSON_PLACEHOLDER -->;
+
+    // INTERACTIVE SIZE TABS FILTER SYSTEM
+    const tabs = document.querySelectorAll(".cat-tab");
+    const cards = document.querySelectorAll(".portfolio-card");
+    const noProjectsLabel = document.getElementById("no-projects-label");
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        const cat = tab.getAttribute("data-cat");
+
+        // Swap tab active states
+        tabs.forEach(t => {
+          t.classList.remove("text-neutral-900", "font-medium");
+          t.classList.add("text-neutral-400");
+          t.querySelector(".cat-underline").classList.add("hidden");
+        });
+        tab.classList.remove("text-neutral-400");
+        tab.classList.add("text-neutral-950", "font-medium");
+        tab.querySelector(".cat-underline").classList.remove("hidden");
+
+        // Filter cards
+        let visibleCount = 0;
+        cards.forEach(card => {
+          const cardCat = card.getAttribute("data-scale");
+          if (cat === "All" || cardCat === cat) {
+            card.classList.remove("hidden-scale");
+            visibleCount++;
+          } else {
+            card.classList.add("hidden-scale");
+          }
+        });
+
+        // Trigger vacancy message if zero specimens match
+        if (visibleCount === 0) {
+          noProjectsLabel.classList.remove("hidden");
+        } else {
+          noProjectsLabel.classList.add("hidden");
+        }
+        
+        // Quietly update query string for Obsidian users
+        const queryVal = cat === "All" ? "" : "?category=" + encodeURIComponent(cat);
+        window.history.replaceState({}, "", window.location.pathname + queryVal);
+      });
+    });
+
+    // Parse incoming Obsidian portfolio queries
+    const params = new URLSearchParams(window.location.search);
+    const initialCat = params.get("category");
+    if (initialCat) {
+      const targetTab = Array.from(tabs).find(t => t.getAttribute("data-cat") === initialCat);
+      if (targetTab) {
+        targetTab.click();
+      }
+    }
+
+    // SEARCH DRAWER ENGINE HANDLERS
+    const searchOverlay = document.getElementById("search-overlay");
+    const closeSearchBtn = document.getElementById("close-search-btn");
+    const searchInput = document.getElementById("search-input");
+    const searchResults = document.getElementById("search-results");
+
+    document.querySelectorAll(".search-trigger").forEach(btn => {
+      btn.addEventListener("click", () => {
+        searchOverlay.classList.remove("hidden");
+        setTimeout(() => searchOverlay.classList.add("opacity-100"), 10);
+        searchInput.focus();
+      });
+    });
+
+    closeSearchBtn.addEventListener("click", () => {
+      searchOverlay.classList.remove("opacity-100");
+      setTimeout(() => {
+        searchOverlay.classList.add("hidden");
+      }, 300);
+    });
+
+    function performSearch(query) {
+      searchResults.innerHTML = "";
+      const normalized = query.toLowerCase().trim();
+      if (!normalized) {
+        searchResults.innerHTML = '<span class="text-neutral-400 text-xs font-mono tracking-widest col-span-2 py-4">ENTER MATTERS IN THE INPUT LINE TO RETRIEVE SPECIMENS...</span>';
+        return;
+      }
+
+      const matched = PROJECT_DATA.filter(proj => {
+        const titleMatch = proj.title.toLowerCase().includes(normalized);
+        const subMatch = proj.subtitle.toLowerCase().includes(normalized);
+        const sizeMatch = proj.sizeCategory.toLowerCase().includes(normalized);
+        const specMatch = proj.specs.some(s => s.value.toLowerCase().includes(normalized));
+        return titleMatch || subMatch || sizeMatch || specMatch;
+      });
+
+      if (matched.length === 0) {
+        searchResults.innerHTML = '<span class="text-neutral-400 text-xs font-mono tracking-widest col-span-2 py-4">NO COMPATIBLE ARCHITECTURAL CONSTRUCTS FOUND FOR THIS CRITERION.</span>';
+        return;
+      }
+
+      matched.forEach(proj => {
+        const item = document.createElement("a");
+        item.href = `/portfolio/${proj.id}.html`;
+        item.className = "group flex items-center gap-4 p-2.5 border-b border-stone-200/50 hover:bg-stone-100/40 transition-colors";
+        item.innerHTML = `
+          <div class="w-16 h-12 bg-stone-200 overflow-hidden shrink-0">
+            <img src="${proj.heroImage}" alt="${proj.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div>
+            <h4 class="font-serif text-sm tracking-[0.08em] text-neutral-900 group-hover:text-[#B59F7E] transition-colors font-medium uppercase">${proj.title}</h4>
+            <p class="text-[9px] font-mono tracking-widest text-neutral-400 uppercase mt-0.5">${proj.sizeCategory} PANEL / ${proj.specs[0].value}</p>
+          </div>
+        `;
+        searchResults.appendChild(item);
+      });
+    }
+
+    searchInput.addEventListener("input", (e) => performSearch(e.target.value));
+
+    document.querySelectorAll(".search-hint").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const query = btn.textContent;
+        searchInput.value = query;
+        performSearch(query);
+      });
+    });
+
+    // Hamburger Menu Logic
+    const hamBtn = document.getElementById("hamburger-btn");
+    const closeHamBtn = document.getElementById("close-hamburger-btn");
+    const hamMenu = document.getElementById("hamburger-menu");
+    const hamOverlay = document.getElementById("hamburger-overlay");
+
+    function openHamburgerMenu() {
+      if(!hamMenu) return;
+      hamMenu.classList.remove("-translate-x-full");
+      hamOverlay.classList.remove("opacity-0", "pointer-events-none");
+      hamOverlay.classList.add("opacity-100", "pointer-events-auto");
+    }
+
+    function closeHamburgerMenu() {
+      if(!hamMenu) return;
+      hamMenu.classList.add("-translate-x-full");
+      hamOverlay.classList.remove("opacity-100", "pointer-events-auto");
+      hamOverlay.classList.add("opacity-0", "pointer-events-none");
+    }
+
+    if(hamBtn) hamBtn.addEventListener("click", openHamburgerMenu);
+    if(closeHamBtn) closeHamBtn.addEventListener("click", closeHamburgerMenu);
+    if(hamOverlay) hamOverlay.addEventListener("click", closeHamburgerMenu);
+
+    document.querySelectorAll('.menu-item').forEach(link => {
+      link.addEventListener("click", () => {
+        setTimeout(closeHamburgerMenu, 300);
+      });
+    });
+
+    performSearch("");
+  </script>
+</body>
+</html>

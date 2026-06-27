@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #B59F7E;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8F7651;
+}
+
+body {
+  background-color: #FAF7F2;
+  color: #111111;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
