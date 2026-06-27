@@ -285,7 +285,7 @@ highlights:
     image: https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80
 ---
 
-360 West 傲立於城市天際線之上，是對材質重量感與連續空間的深刻探索。此住宅專為藝術收藏家特別訂製，利用溫暖的木質折牆與高度拋光的威尼斯灰泥天花板，在平面格局中建立起深邃的幾何視覺連結。
+360 West 傲立於城市天際線之上，是對材質重量感與連續空間的深刻探索。此住宅專為藝術收藏家特別訂製，利用溫暖的木質折牆與高度拋高的威尼斯灰泥天花板，在平面格局中建立起深邃的幾何視覺連結。
 
 每一處櫃體與護牆皆完美整合於建築主體之中。牆面上的波浪胡桃木面板巧妙隱藏了通往次臥及訂製更衣間的暗門，而廚房核心則是一座完全由卡拉卡塔紫大理石雕刻而成的巨大懸浮中島，呈現如潑墨山水般的藝術焦點。
 
@@ -519,9 +519,15 @@ function build() {
     console.log("Syncing root assets directory...");
     copyFolderSync('./assets', './dist/assets');
   }
-  if (fs.existsSync('./images')) {
-    console.log("Syncing root images directory...");
-    copyFolderSync('./images', './dist/images');
+  
+  // ⭐ 【關鍵修復】自動把 obsidian-vault 內的 images 複製到 dist/image (符合你前端期待的單數 image)
+  const vaultImagesPath = './obsidian-vault/images';
+  if (fs.existsSync(vaultImagesPath)) {
+    console.log("📌 偵測到 Obsidian 圖片庫，正在自動同步到 dist/image 目錄...");
+    copyFolderSync(vaultImagesPath, './dist/image');
+  } else if (fs.existsSync('./images')) {
+    // 備用方案：如果外層有 images 也幫你搬過去
+    copyFolderSync('./images', './dist/image');
   }
   
   // Read core templates
@@ -673,7 +679,7 @@ function build() {
         html = html.replace(/DESIGN REGISTRY SEARCH ENGINE/g, '設計檔案搜尋引擎');
         html = html.replace(/placeholder="ENTER LOCATION, MATERIAL, OR SCALE \(E.G. WALNUT, ANTWERP, MEDIUM\)\.\.\."/g, 'placeholder="輸入工程地點、主要材質或規模結構（例如：胡桃木、安特衛普、中型）..."');
         html = html.replace(/SUGGESTED FILTERS:/g, '推薦篩選:');
-        html = html.replace(/>ANTWERP<\/button>/g, '>安特衛普</button>');
+        html = html.replace(/>ANTWERP<\/button>/g, '>安特鋪</button>');
         html = html.replace(/>WALNUT<\/button>/g, '>胡桃木</button>');
         html = html.replace(/>MARBLE<\/button>/g, '>大理石</button>');
         html = html.replace(/>MEDIUM<\/button>/g, '>中型</button>');
