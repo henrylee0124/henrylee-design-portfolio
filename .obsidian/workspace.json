@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian-vault/projects/en/BelvedereGarden.md",
+                "file": "obsidian-vault/projects/zh/larvotto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BelvedereGarden"
+              "title": "larvotto"
             }
           }
         ]
@@ -164,13 +164,23 @@
               "icon": "lucide-list",
               "title": "Outline of gemini-code-1782159818695"
             }
+          },
+          {
+            "id": "deee8b511c135957",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -180,14 +190,41 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "0473580c36b2367a",
   "lastOpenFiles": [
+    "obsidian-vault/projects/en/Larvotto.md",
+    "dist/image/Larvotto/Larvotto_living 2.jpg",
+    "dist/image/Larvotto/Larvotto_living.jpg",
+    "dist/image/Larvotto/Larvotto_kitchen.jpg",
+    "obsidian-vault/images/Larvotto/Larvotto_living.jpg",
+    "obsidian-vault/images/Larvotto/Gemini_Generated_Image_3sgst03sgst03sgs (1).jpg",
+    "dist/image/Larvotto/Larvotto_guestbath.jpg",
+    "obsidian-vault/projects/zh/FortuneGarden.md",
+    "obsidian-vault/projects/zh/larvotto.md",
+    "obsidian-vault/projects/en/HONGKONGGARDEN.md",
+    "dist/image/WU1.webp",
+    "dist/image/P1.webp",
+    "dist/image/THEHUDSON/DSC01684.jpg",
+    "dist/image/THEHUDSON/DSC01672.jpg",
+    "dist/image/THEHUDSON",
+    "dist/zh/projects/larvotto_apartment.html",
+    "dist/en/projects/larvotto_apartment.html",
+    "dist/image/VillaMonteRosa",
+    "dist/image/TheMorgan",
+    "dist/image/THELEGACY",
+    "dist/image/TaiTamRoad",
+    "dist/image/Shatinlodge",
+    "dist/image/MiamiMansion",
+    "dist/image/Larvotto",
+    "obsidian-vault/projects/en/gemini-code-1785124065000.md",
+    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
+    "obsidian-vault/projects/en/BelvedereGarden.md",
     "obsidian-vault/projects/en/FortuneGarden.md",
     "obsidian-vault/projects/en/grandcentral.md",
-    "obsidian-vault/projects/en/HONGKONGGARDEN.md",
     "obsidian-vault/projects/en/MiamiMansion.md",
     "obsidian-vault/projects/en/SHATINLODGEAPARTMENT.md",
     "obsidian-vault/projects/en/TaiTamRoad.md",
@@ -199,37 +236,10 @@
     "obsidian-vault/projects/zh/Themorgan.md",
     "obsidian-vault/projects/en/villamonterosa.md",
     "obsidian-vault/projects/zh/BelvedereGarden.md",
-    "obsidian-vault/projects/zh/FortuneGarden.md",
     "obsidian-vault/projects/zh/grandcentral.md",
-    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
     "obsidian-vault/projects/zh/MiamiMansion.md",
     "obsidian-vault/projects/zh/SHATINLODGEAPARTMENT_ZH.md",
     "obsidian-vault/projects/zh/THEDYNASTY.md",
-    "obsidian-vault/projects/zh/THEHUDSON.md",
-    "obsidian-vault/projects/zh/THELEGACY.md",
-    "obsidian-vault/projects/zh/villamonterosa.md",
-    "dist/image/VillaMonteRosa/01_diningroom.webp",
-    "dist/image/VillaMonteRosa/06_bedroom2.webp",
-    "dist/image/VillaMonteRosa/09_bedroom2.webp",
-    "dist/image/VillaMonteRosa/07_masterbedroom.webp",
-    "dist/image/VillaMonteRosa/08_bedroom2.webp",
-    "dist/image/VillaMonteRosa/05_bedroom1.webp",
-    "dist/image/VillaMonteRosa/05_bathroom1.webp",
-    "dist/image/VillaMonteRosa/04_studyroom.webp",
-    "dist/image/VillaMonteRosa/03_kitchen.webp",
-    "dist/image/VillaMonteRosa/02_diningroom.webp",
-    "dist/image/VillaMonteRosa",
-    "dist/image/villamonterosa",
-    "dist/image/New folder",
-    "dist/en/projects/THEDYNASTY.html",
-    "dist/zh/projects/THEDYNASTY.html",
-    "dist/zh/projects/tw-dynasty.html",
-    "dist/en/projects/tw-dynasty.html",
-    "dist/image/Dynesty",
-    "dist/zh/projects/conduit-duplex.html",
-    "dist/zh/projects/BelvedereGarden.html",
-    "obsidian-vault/projects/zh/themorgan.md",
-    "obsidian-vault/projects/en/BelvedereGarden.md",
-    "obsidian-vault/projects/en/360-west.md"
+    "obsidian-vault/projects/zh/THEHUDSON.md"
   ]
 }
