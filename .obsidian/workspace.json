@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian-vault/projects/zh/larvotto.md",
+                "file": "obsidian-vault/projects/en/BC_surrey.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "larvotto"
+              "title": "BC_surrey"
             }
           }
         ]
@@ -196,20 +196,27 @@
   },
   "active": "0473580c36b2367a",
   "lastOpenFiles": [
-    "obsidian-vault/projects/en/Larvotto.md",
-    "dist/image/Larvotto/Larvotto_living 2.jpg",
-    "dist/image/Larvotto/Larvotto_living.jpg",
-    "dist/image/Larvotto/Larvotto_kitchen.jpg",
-    "obsidian-vault/images/Larvotto/Larvotto_living.jpg",
-    "obsidian-vault/images/Larvotto/Gemini_Generated_Image_3sgst03sgst03sgs (1).jpg",
-    "dist/image/Larvotto/Larvotto_guestbath.jpg",
-    "obsidian-vault/projects/zh/FortuneGarden.md",
+    "obsidian-vault/projects/zh/BC_surrey.md",
+    "obsidian-vault/projects/en/BC_surrey.md",
+    "obsidian-vault/projects/en/MiamiMansion.md",
+    "obsidian-vault/projects/zh/BelvedereGarden.md",
+    "obsidian-vault/projects/en/gemini-code-1788807824799.md",
     "obsidian-vault/projects/zh/larvotto.md",
+    "dist/image/SurreyHouse/Dining.webp",
+    "dist/image/SurreyHouse/Living room.webp",
+    "dist/image/SurreyHouse/Guestbath.webp",
+    "dist/image/SurreyHouse/Ensuite.webp",
+    "dist/image/SurreyHouse/Guestbedroom.webp",
+    "dist/image/SurreyHouse/Masterbedroom.webp",
+    "dist/image/SurreyHouse/Gemini_Generated_Image_ktq3xvktq3xvktq3.webp",
+    "dist/image/SurreyHouse/Gemini_Generated_Image_i7izz2i7izz2i7iz.webp",
+    "dist/image/SurreyHouse/Gemini_Generated_Image_cremg5cremg5crem.webp",
+    "dist/image/SurreyHouse/Gemini_Generated_Image_b07b1db07b1db07b.webp",
+    "dist/image/SurreyHouse",
+    "dist/image/New folder",
+    "obsidian-vault/projects/en/Larvotto.md",
+    "obsidian-vault/projects/zh/FortuneGarden.md",
     "obsidian-vault/projects/en/HONGKONGGARDEN.md",
-    "dist/image/WU1.webp",
-    "dist/image/P1.webp",
-    "dist/image/THEHUDSON/DSC01684.jpg",
-    "dist/image/THEHUDSON/DSC01672.jpg",
     "dist/image/THEHUDSON",
     "dist/zh/projects/larvotto_apartment.html",
     "dist/en/projects/larvotto_apartment.html",
@@ -218,14 +225,11 @@
     "dist/image/THELEGACY",
     "dist/image/TaiTamRoad",
     "dist/image/Shatinlodge",
-    "dist/image/MiamiMansion",
-    "dist/image/Larvotto",
     "obsidian-vault/projects/en/gemini-code-1785124065000.md",
     "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
     "obsidian-vault/projects/en/BelvedereGarden.md",
     "obsidian-vault/projects/en/FortuneGarden.md",
     "obsidian-vault/projects/en/grandcentral.md",
-    "obsidian-vault/projects/en/MiamiMansion.md",
     "obsidian-vault/projects/en/SHATINLODGEAPARTMENT.md",
     "obsidian-vault/projects/en/TaiTamRoad.md",
     "obsidian-vault/projects/zh/TaiTamRoad.md",
@@ -235,11 +239,8 @@
     "obsidian-vault/projects/en/Themorgan.md",
     "obsidian-vault/projects/zh/Themorgan.md",
     "obsidian-vault/projects/en/villamonterosa.md",
-    "obsidian-vault/projects/zh/BelvedereGarden.md",
     "obsidian-vault/projects/zh/grandcentral.md",
     "obsidian-vault/projects/zh/MiamiMansion.md",
-    "obsidian-vault/projects/zh/SHATINLODGEAPARTMENT_ZH.md",
-    "obsidian-vault/projects/zh/THEDYNASTY.md",
-    "obsidian-vault/projects/zh/THEHUDSON.md"
+    "obsidian-vault/projects/zh/SHATINLODGEAPARTMENT_ZH.md"
   ]
 }
