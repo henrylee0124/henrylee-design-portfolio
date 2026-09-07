@@ -194,8 +194,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0473580c36b2367a",
+  "active": "45e175f43836c2a2",
   "lastOpenFiles": [
+    "obsidian-vault/images/SurreyHouse/Foyer.jpg",
+    "obsidian-vault/images/SurreyHouse/Guestbedroom.webp",
+    "obsidian-vault/images/SurreyHouse/Dining.webp",
+    "obsidian-vault/images/SurreyHouse/NOOK.jpg",
+    "obsidian-vault/images/SurreyHouse/Living room.webp",
+    "obsidian-vault/images/SurreyHouse/Ensuite.webp",
+    "obsidian-vault/images/SurreyHouse/Guestbath.webp",
+    "obsidian-vault/images/SurreyHouse/Masterbedroom.webp",
+    "obsidian-vault/images/SurreyHouse",
     "obsidian-vault/projects/zh/BC_surrey.md",
     "obsidian-vault/projects/zh/BelvedereGarden.md",
     "obsidian-vault/projects/en/BC_surrey.md",
@@ -205,13 +214,6 @@
     "dist/image/SurreyHouse/Dining.webp",
     "dist/image/SurreyHouse/Living room.webp",
     "dist/image/SurreyHouse/Guestbath.webp",
-    "dist/image/SurreyHouse/Ensuite.webp",
-    "dist/image/SurreyHouse/Guestbedroom.webp",
-    "dist/image/SurreyHouse/Masterbedroom.webp",
-    "dist/image/SurreyHouse/Gemini_Generated_Image_ktq3xvktq3xvktq3.webp",
-    "dist/image/SurreyHouse/Gemini_Generated_Image_i7izz2i7izz2i7iz.webp",
-    "dist/image/SurreyHouse/Gemini_Generated_Image_cremg5cremg5crem.webp",
-    "dist/image/SurreyHouse/Gemini_Generated_Image_b07b1db07b1db07b.webp",
     "dist/image/SurreyHouse",
     "dist/image/New folder",
     "obsidian-vault/projects/en/Larvotto.md",
@@ -224,7 +226,6 @@
     "dist/image/TheMorgan",
     "dist/image/THELEGACY",
     "dist/image/TaiTamRoad",
-    "dist/image/Shatinlodge",
     "obsidian-vault/projects/en/gemini-code-1785124065000.md",
     "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
     "obsidian-vault/projects/en/BelvedereGarden.md",
@@ -240,7 +241,6 @@
     "obsidian-vault/projects/zh/Themorgan.md",
     "obsidian-vault/projects/en/villamonterosa.md",
     "obsidian-vault/projects/zh/grandcentral.md",
-    "obsidian-vault/projects/zh/MiamiMansion.md",
-    "obsidian-vault/projects/zh/SHATINLODGEAPARTMENT_ZH.md"
+    "obsidian-vault/projects/zh/MiamiMansion.md"
   ]
 }
