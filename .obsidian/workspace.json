@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian-vault/projects/en/BC_surrey.md",
+                "file": "obsidian-vault/projects/en/vancouverwest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BC_surrey"
+              "title": "vancouverwest"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -194,26 +196,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "45e175f43836c2a2",
+  "active": "0473580c36b2367a",
   "lastOpenFiles": [
-    "obsidian-vault/images/SurreyHouse/Foyer.jpg",
-    "obsidian-vault/images/SurreyHouse/Guestbedroom.webp",
-    "obsidian-vault/images/SurreyHouse/Dining.webp",
-    "obsidian-vault/images/SurreyHouse/NOOK.jpg",
-    "obsidian-vault/images/SurreyHouse/Living room.webp",
-    "obsidian-vault/images/SurreyHouse/Ensuite.webp",
-    "obsidian-vault/images/SurreyHouse/Guestbath.webp",
-    "obsidian-vault/images/SurreyHouse/Masterbedroom.webp",
+    "dist/zh/projects/van-west-house.html",
+    "dist/en/projects/van-west-house.html",
+    "obsidian-vault/projects/en/villamonterosa.md",
+    "obsidian-vault/projects/zh/vancouverwest_zh.md",
+    "obsidian-vault/projects/en/vancouverwest.md",
+    "obsidian-vault/projects/en/gemini-code-1789409452903.md",
+    "obsidian-vault/images/VancouverWest/L1060768.JPG",
+    "dist/image/VancouverWest/L1060768.JPG",
+    "dist/image/VancouverWest/L1060793.JPG",
+    "dist/image/VancouverWest/L1060792.JPG",
+    "dist/image/VancouverWest/L1060786.JPG",
+    "dist/image/VancouverWest/L1060779.JPG",
+    "dist/image/VancouverWest/L1060775.JPG",
+    "dist/image/VancouverWest/L1060771.JPG",
+    "dist/image/VancouverWest/L1060766.JPG",
+    "dist/image/VancouverWest/L1060774.JPG",
+    "dist/image/VancouverWest",
+    "obsidian-vault/images/VancouverWest",
+    "obsidian-vault/images/VancouverWset",
+    "obsidian-vault/images/New folder",
+    "obsidian-vault/projects/en/BC_surrey.md",
     "obsidian-vault/images/SurreyHouse",
     "obsidian-vault/projects/zh/BC_surrey.md",
     "obsidian-vault/projects/zh/BelvedereGarden.md",
-    "obsidian-vault/projects/en/BC_surrey.md",
     "obsidian-vault/projects/en/MiamiMansion.md",
     "obsidian-vault/projects/en/gemini-code-1788807824799.md",
     "obsidian-vault/projects/zh/larvotto.md",
-    "dist/image/SurreyHouse/Dining.webp",
-    "dist/image/SurreyHouse/Living room.webp",
-    "dist/image/SurreyHouse/Guestbath.webp",
     "dist/image/SurreyHouse",
     "dist/image/New folder",
     "obsidian-vault/projects/en/Larvotto.md",
@@ -221,11 +232,6 @@
     "obsidian-vault/projects/en/HONGKONGGARDEN.md",
     "dist/image/THEHUDSON",
     "dist/zh/projects/larvotto_apartment.html",
-    "dist/en/projects/larvotto_apartment.html",
-    "dist/image/VillaMonteRosa",
-    "dist/image/TheMorgan",
-    "dist/image/THELEGACY",
-    "dist/image/TaiTamRoad",
     "obsidian-vault/projects/en/gemini-code-1785124065000.md",
     "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
     "obsidian-vault/projects/en/BelvedereGarden.md",
@@ -237,10 +243,6 @@
     "obsidian-vault/projects/en/thedynasty.md",
     "obsidian-vault/projects/en/THEHUDSON.md",
     "obsidian-vault/projects/en/THELEGACY.md",
-    "obsidian-vault/projects/en/Themorgan.md",
-    "obsidian-vault/projects/zh/Themorgan.md",
-    "obsidian-vault/projects/en/villamonterosa.md",
-    "obsidian-vault/projects/zh/grandcentral.md",
-    "obsidian-vault/projects/zh/MiamiMansion.md"
+    "obsidian-vault/projects/en/Themorgan.md"
   ]
 }
