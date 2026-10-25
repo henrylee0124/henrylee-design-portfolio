@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian-vault/projects/en/vancouverwest.md",
+                "file": "obsidian-vault/projects/zh/GrandPromenade.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "vancouverwest"
+              "title": "GrandPromenade"
             }
           }
         ]
@@ -198,22 +198,31 @@
   },
   "active": "0473580c36b2367a",
   "lastOpenFiles": [
+    "obsidian-vault/projects/zh/FortuneGarden.md",
+    "obsidian-vault/projects/zh/GrandPromenade.md",
+    "obsidian-vault/projects/en/GrandPromenade.md",
+    "obsidian-vault/images/GrandPromendade/cover.jpg",
+    "dist/image/GrandPromendade/cover.jpg",
+    "dist/image/GrandPromendade/Study02.jpg",
+    "dist/image/GrandPromendade/Living 02.jpg",
+    "dist/image/GrandPromendade/Master 01.jpg",
+    "dist/image/GrandPromendade/Study01.jpg",
+    "dist/image/GrandPromendade/Minimalist TV Wall with Marble Console.jpg",
+    "dist/image/GrandPromendade/Master 02.jpg",
+    "dist/image/GrandPromendade/Living 04.jpg",
+    "dist/image/GrandPromendade/Living 03.jpg",
+    "dist/image/GrandPromendade",
+    "obsidian-vault/images/GrandPromendade",
+    "obsidian-vault/projects/zh/grandcentral.md",
+    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
+    "dist/image/Grand Promendade",
+    "obsidian-vault/projects/en/gemini-code-1792904241764.md",
+    "obsidian-vault/projects/en/vancouverwest.md",
     "dist/zh/projects/van-west-house.html",
     "dist/en/projects/van-west-house.html",
     "obsidian-vault/projects/en/villamonterosa.md",
     "obsidian-vault/projects/zh/vancouverwest_zh.md",
-    "obsidian-vault/projects/en/vancouverwest.md",
     "obsidian-vault/projects/en/gemini-code-1789409452903.md",
-    "obsidian-vault/images/VancouverWest/L1060768.JPG",
-    "dist/image/VancouverWest/L1060768.JPG",
-    "dist/image/VancouverWest/L1060793.JPG",
-    "dist/image/VancouverWest/L1060792.JPG",
-    "dist/image/VancouverWest/L1060786.JPG",
-    "dist/image/VancouverWest/L1060779.JPG",
-    "dist/image/VancouverWest/L1060775.JPG",
-    "dist/image/VancouverWest/L1060771.JPG",
-    "dist/image/VancouverWest/L1060766.JPG",
-    "dist/image/VancouverWest/L1060774.JPG",
     "dist/image/VancouverWest",
     "obsidian-vault/images/VancouverWest",
     "obsidian-vault/images/VancouverWset",
@@ -225,24 +234,14 @@
     "obsidian-vault/projects/en/MiamiMansion.md",
     "obsidian-vault/projects/en/gemini-code-1788807824799.md",
     "obsidian-vault/projects/zh/larvotto.md",
-    "dist/image/SurreyHouse",
-    "dist/image/New folder",
     "obsidian-vault/projects/en/Larvotto.md",
-    "obsidian-vault/projects/zh/FortuneGarden.md",
     "obsidian-vault/projects/en/HONGKONGGARDEN.md",
-    "dist/image/THEHUDSON",
-    "dist/zh/projects/larvotto_apartment.html",
     "obsidian-vault/projects/en/gemini-code-1785124065000.md",
-    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
     "obsidian-vault/projects/en/BelvedereGarden.md",
     "obsidian-vault/projects/en/FortuneGarden.md",
     "obsidian-vault/projects/en/grandcentral.md",
     "obsidian-vault/projects/en/SHATINLODGEAPARTMENT.md",
     "obsidian-vault/projects/en/TaiTamRoad.md",
-    "obsidian-vault/projects/zh/TaiTamRoad.md",
-    "obsidian-vault/projects/en/thedynasty.md",
-    "obsidian-vault/projects/en/THEHUDSON.md",
-    "obsidian-vault/projects/en/THELEGACY.md",
-    "obsidian-vault/projects/en/Themorgan.md"
+    "obsidian-vault/projects/zh/TaiTamRoad.md"
   ]
 }

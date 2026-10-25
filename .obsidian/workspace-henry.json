@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "9796552aa09da1f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b84dc68fc2cadea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0473580c36b2367a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "obsidian-vault/projects/en/BC_surrey.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BC_surrey"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "02c963df1a71298f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3f9b98846f66510",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45e175f43836c2a2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "df1c31286bb93990",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "94cce302c77a2494",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 369.5
+  },
+  "right": {
+    "id": "25d5d14738fdce2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac721214a9605c51",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a05aa041cdca9b41",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for gemini-code-1782159818695"
+            }
+          },
+          {
+            "id": "60b29a955c5a9e7f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from gemini-code-1782159818695"
+            }
+          },
+          {
+            "id": "f7af1cf8c8539ec1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "87110bf7cc66dd17",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "025a8c656ab96779",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "obsidian-vault/projects/en/gemini-code-1782159818695.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of gemini-code-1782159818695"
+            }
+          },
+          {
+            "id": "deee8b511c135957",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "45e175f43836c2a2",
+  "lastOpenFiles": [
+    "obsidian-vault/images/SurreyHouse/Foyer.jpg",
+    "obsidian-vault/images/SurreyHouse/Guestbedroom.webp",
+    "obsidian-vault/images/SurreyHouse/Dining.webp",
+    "obsidian-vault/images/SurreyHouse/NOOK.jpg",
+    "obsidian-vault/images/SurreyHouse/Living room.webp",
+    "obsidian-vault/images/SurreyHouse/Ensuite.webp",
+    "obsidian-vault/images/SurreyHouse/Guestbath.webp",
+    "obsidian-vault/images/SurreyHouse/Masterbedroom.webp",
+    "obsidian-vault/images/SurreyHouse",
+    "obsidian-vault/projects/zh/BC_surrey.md",
+    "obsidian-vault/projects/zh/BelvedereGarden.md",
+    "obsidian-vault/projects/en/BC_surrey.md",
+    "obsidian-vault/projects/en/MiamiMansion.md",
+    "obsidian-vault/projects/en/gemini-code-1788807824799.md",
+    "obsidian-vault/projects/zh/larvotto.md",
+    "dist/image/SurreyHouse/Dining.webp",
+    "dist/image/SurreyHouse/Living room.webp",
+    "dist/image/SurreyHouse/Guestbath.webp",
+    "dist/image/SurreyHouse",
+    "dist/image/New folder",
+    "obsidian-vault/projects/en/Larvotto.md",
+    "obsidian-vault/projects/zh/FortuneGarden.md",
+    "obsidian-vault/projects/en/HONGKONGGARDEN.md",
+    "dist/image/THEHUDSON",
+    "dist/zh/projects/larvotto_apartment.html",
+    "dist/en/projects/larvotto_apartment.html",
+    "dist/image/VillaMonteRosa",
+    "dist/image/TheMorgan",
+    "dist/image/THELEGACY",
+    "dist/image/TaiTamRoad",
+    "obsidian-vault/projects/en/gemini-code-1785124065000.md",
+    "obsidian-vault/projects/zh/HONGKONGGARDEN_ZH.md",
+    "obsidian-vault/projects/en/BelvedereGarden.md",
+    "obsidian-vault/projects/en/FortuneGarden.md",
+    "obsidian-vault/projects/en/grandcentral.md",
+    "obsidian-vault/projects/en/SHATINLODGEAPARTMENT.md",
+    "obsidian-vault/projects/en/TaiTamRoad.md",
+    "obsidian-vault/projects/zh/TaiTamRoad.md",
+    "obsidian-vault/projects/en/thedynasty.md",
+    "obsidian-vault/projects/en/THEHUDSON.md",
+    "obsidian-vault/projects/en/THELEGACY.md",
+    "obsidian-vault/projects/en/Themorgan.md",
+    "obsidian-vault/projects/zh/Themorgan.md",
+    "obsidian-vault/projects/en/villamonterosa.md",
+    "obsidian-vault/projects/zh/grandcentral.md",
+    "obsidian-vault/projects/zh/MiamiMansion.md"
+  ]
+}
